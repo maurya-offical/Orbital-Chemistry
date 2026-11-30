@@ -1,0 +1,5 @@
+# Copy your OLD application.properties here and name the file application-local.properties
+# (it is git-ignored, so your real passwords never reach GitHub).
+# Run locally with the profile "local":
+#   IntelliJ: Run configuration > Active profiles = local
+#   Terminal: mvn spring-boot:run -Dspring-boot.run.profiles=local

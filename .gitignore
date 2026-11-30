@@ -1,0 +1,7 @@
+target/
+uploads/
+.idea/
+.vscode/
+*.iml
+.env
+src/main/resources/application-local.properties
