@@ -1245,19 +1245,19 @@
       <h2 style="margin-top:56px">Our teachers</h2>
       <div class="team">
         <div class="panel">
-          <div class="ava" style="background:#2D4BFF">PM</div>
-          <h3>Dr. Pritesh Maurya</h3>
-          <p style="margin:0">Organic chemistry, Physical chemistry,Inorganic chemistry 8 years teaching</p>
+          <div class="ava" style="background:#2D4BFF">AS</div>
+          <h3>Dr. Anika Sharma</h3>
+          <p style="margin:0">Organic chemistry, 15 years teaching</p>
         </div>
         <div class="panel">
           <div class="ava" style="background:#14A98A">RM</div>
           <h3>Rohan Mehta</h3>
-          <p style="margin:0">Manager</p>
+          <p style="margin:0">Physical chemistry, JEE specialist</p>
         </div>
         <div class="panel">
           <div class="ava" style="background:#C97A00">NK</div>
           <h3>Neha Kapoor</h3>
-          <p style="margin:0">Receptionist</p>
+          <p style="margin:0">Inorganic chemistry, NEET mentor</p>
         </div>
       </div>
     </section>
@@ -1268,7 +1268,7 @@
           <h2>Contact us</h2>
           <p>Questions about a course, payments or batches? Send a message and we will reply within one working day.</p>
           <p><b style="color:var(--ink)">Email</b><br>hello@orbitalchemistry.com</p>
-          <p><b style="color:var(--ink)">Phone</b><br>+91 9898989898</p>
+          <p><b style="color:var(--ink)">Phone</b><br>+91 00000 00000</p>
           <p><b style="color:var(--ink)">Hours</b><br>Mon–Sat, 9 am to 7 pm</p>
         </div>
         <form class="panel" id="contactForm">
@@ -1320,7 +1320,8 @@
   <div id="toast" role="status"></div>
 
   <script>
-    var API_BASE = "http://localhost:8080"; /* your backend address */
+    var PROD_API = "https://orbital-chemistry-kk6s.onrender.com"; /* after deploying the backend, paste its https address here (no trailing slash) */
+    var API_BASE = (location.hostname === "localhost" || location.hostname === "127.0.0.1") ? "http://localhost:8080" : PROD_API;
     var GOOGLE_CLIENT_ID = ""; /* paste your Google Client ID here to enable Google sign-in */
     var cur = "All", list = [];
     function toast(m) { var t = document.getElementById("toast"); t.textContent = m; t.classList.add("show"); setTimeout(function () { t.classList.remove("show") }, 2600) }
